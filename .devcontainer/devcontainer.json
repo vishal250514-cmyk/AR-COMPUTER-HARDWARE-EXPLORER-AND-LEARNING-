@@ -1,0 +1,14 @@
+{
+  "name": "AR Computer Hardware Explorer Desktop",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Browser Desktop (noVNC)",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
