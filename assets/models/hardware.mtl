@@ -1,0 +1,103 @@
+# AR Computer Explorer - Blender Compatible Material Library
+newmtl pcb_dark
+Kd 0.05 0.09 0.14
+Ks 0.25 0.28 0.35
+Ns 36
+d 1.0
+
+newmtl pcb_teal
+Kd 0.04 0.32 0.26
+Ks 0.30 0.45 0.40
+Ns 42
+d 1.0
+
+newmtl pcb_black
+Kd 0.07 0.08 0.10
+Ks 0.20 0.22 0.25
+Ns 28
+d 1.0
+
+newmtl aluminum
+Kd 0.68 0.73 0.78
+Ks 0.85 0.88 0.92
+Ns 96
+d 1.0
+
+newmtl dark_metal
+Kd 0.20 0.23 0.29
+Ks 0.70 0.75 0.82
+Ns 72
+d 1.0
+
+newmtl copper
+Kd 0.78 0.42 0.20
+Ks 0.88 0.62 0.42
+Ns 88
+d 1.0
+
+newmtl gold
+Kd 0.88 0.70 0.22
+Ks 0.92 0.84 0.45
+Ns 110
+d 1.0
+
+newmtl silver_chrome
+Kd 0.82 0.85 0.90
+Ks 0.95 0.95 0.98
+Ns 128
+d 1.0
+
+newmtl plastic_dark
+Kd 0.11 0.13 0.17
+Ks 0.28 0.30 0.34
+Ns 24
+d 1.0
+
+newmtl neon_cyan
+Kd 0.00 0.85 1.00
+Ks 0.90 0.98 1.00
+Ns 100
+Ke 0.55 0.90 1.00
+d 1.0
+
+newmtl neon_blue
+Kd 0.15 0.48 1.00
+Ks 0.80 0.90 1.00
+Ns 90
+Ke 0.30 0.55 0.95
+d 1.0
+
+newmtl accent_red
+Kd 0.88 0.18 0.22
+Ks 0.60 0.40 0.40
+Ns 45
+Ke 0.18 0.02 0.02
+d 1.0
+
+newmtl accent_orange
+Kd 0.95 0.55 0.10
+Ks 0.70 0.55 0.35
+Ns 55
+Ke 0.22 0.10 0.00
+d 1.0
+
+newmtl accent_green
+Kd 0.05 0.82 0.48
+Ks 0.65 0.85 0.70
+Ns 60
+Ke 0.10 0.40 0.25
+d 1.0
+
+newmtl tempered_glass
+Kd 0.15 0.55 0.75
+Ks 0.95 0.98 1.00
+Ns 128
+Ke 0.04 0.14 0.20
+d 0.32
+
+newmtl monitor_screen
+Kd 0.05 0.22 0.38
+Ks 0.80 0.90 1.00
+Ns 110
+Ke 0.10 0.35 0.55
+d 1.0

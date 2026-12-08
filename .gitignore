@@ -1,0 +1,17 @@
+# Compiled Java bytecode & temporary files
+bin/
+target/
+sources.txt
+*.class
+
+# Large / downloadable library JARs (fetched automatically via setup_deps.bat or build.bat)
+lib/*.jar
+
+# Runtime SQLite database & captured AR snapshots
+data/*.db
+assets/snapshots/
+
+# IDE metadata (optional keep .project/.classpath for Eclipse)
+.settings/
+.idea/
+*.iml
